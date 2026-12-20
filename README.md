@@ -1,2 +1,3 @@
 # stargazers-log
-A lof of my Repositories
+A log of my Repositories
+Starting out with GitHub - one baby step at a time.
