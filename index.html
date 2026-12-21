@@ -2,10 +2,28 @@
 <html lang="en">
   <head>
     <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Stargazers log</title>
+    <link rel="stylesheet" href="style.css">
   </head>
   <body>
-    <h1>Stargazers log</h1>
-    <p>A log of the repositories I've starred.</p>
+    <main class="page">
+      <header class="page-header">
+        <p class="eyebrow">A little corner of GitHub</p>
+        <h1>Stargazers log <span aria-hidden="true">&#9733;</span></h1>
+        <p class="intro">A log of the repositories I've starred, and the dates they caught my eye.</p>
+      </header>
+
+      <section class="repository-card" aria-labelledby="list-heading">
+        <div class="card-heading">
+          <h2 id="list-heading">Starred repositories</h2>
+          <span class="card-icon" aria-hidden="true">&#9733;</span>
+        </div>
+        <p id="status" class="status" role="status">Loading your repositories...</p>
+        <ul id="starred" class="repository-list"></ul>
+      </section>
+      <footer>Made one star at a time <span aria-hidden="true">&hearts;</span></footer>
+    </main>
+    <script src="script.js"></script>
   </body>
 </html>
