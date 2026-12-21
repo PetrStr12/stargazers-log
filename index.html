@@ -12,6 +12,10 @@
         <p class="eyebrow">A little corner of GitHub</p>
         <h1>Stargazers log <span aria-hidden="true">&#9733;</span></h1>
         <p class="intro">A log of the repositories I've starred, and the dates they caught my eye.</p>
+        <button id="theme-toggle" class="theme-toggle" type="button" aria-pressed="false">
+          <span id="theme-icon" aria-hidden="true">&#9788;</span>
+          <span id="theme-label">Dark mode</span>
+        </button>
       </header>
 
       <section class="repository-card" aria-labelledby="list-heading">
@@ -24,6 +28,9 @@
       </section>
       <footer>Made one star at a time <span aria-hidden="true">&hearts;</span></footer>
     </main>
+    <noscript>
+      <p class="noscript-message">Enable JavaScript to load the starred repositories and use the theme toggle.</p>
+    </noscript>
     <script src="script.js"></script>
   </body>
 </html>
